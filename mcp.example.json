@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maa_pc": {
+      "command": "C:/path/to/maa-mcp/.venv/Scripts/python.exe",
+      "args": ["-E", "-s", "-B", "C:/path/to/maa-mcp/server.py"]
+    }
+  }
+}
