@@ -1,0 +1,27 @@
+# 私人配置和凭据
+/config.toml
+.env
+.env.*
+*.pem
+*.key
+
+# 本地数据、日志与游戏截图
+/data/
+/runtime/
+/work/
+/NVIDIA Corporation/
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.b64
+*.zip
+
+# 本机开发环境
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/

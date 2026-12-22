@@ -1,0 +1,35 @@
+maa_dir = 'C:\Apps\MAA'
+game_exe = 'C:\Games\Arknights\Arknights.exe'
+window_title = "明日方舟"
+
+[database]
+path = "data/maa.db"
+busy_timeout_ms = 5000
+wal_enabled = true
+backup_count = 3
+
+[memory]
+save_task_summary = true
+save_key_screenshots = true
+
+[cleanup]
+enabled = true
+interval_hours = 6
+log_retention_days = 7
+debug_screenshot_limit = 20
+debug_screenshot_days = 7
+completed_task_days = 30
+failed_task_days = 30
+cancelled_task_days = 7
+execution_log_days = 90
+runtime_limit_mb = 200
+
+[storage]
+screenshot_warning_mb = 1024
+database_warning_mb = 100
+minimum_free_space_mb = 1024
+
+[capture]
+idle_release_enabled = true
+idle_timeout_seconds = 300
+request_timeout_seconds = 30

@@ -1,0 +1,9 @@
+[project]
+name = "maa-mcp"
+version = "0.1.0"
+description = "明日方舟 PC 端本机 MCP 工具"
+requires-python = ">=3.12,<3.15"
+dependencies = ["mcp>=1.12,<2", "pillow>=11.3,<14", "psutil>=7,<9"]
+
+[tool.uv]
+package = false
